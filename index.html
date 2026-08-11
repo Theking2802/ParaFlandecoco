@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para ti, mi niña ❤️</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #080912;
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+section {
+    min-height: 100vh;
+    padding: 70px 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+p {
+    max-width: 650px;
+    font-size: 19px;
+    line-height: 1.8;
+    color: #eeeeee;
+}
+
+button {
+    margin-top: 35px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #e91e63;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(233,30,99,.4);
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.portada {
+    background:
+        radial-gradient(circle at 50% 40%, #252447, #080912 65%);
+}
+
+.rosa {
+    color: #ff5c93;
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    width: 100%;
+    max-width: 900px;
+    margin-top: 30px;
+}
+
+.tarjeta {
+    background: rgba(255,255,255,.07);
+    padding: 25px;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,.1);
+}
+
+.tarjeta h3 {
+    color: #ff6b9d;
+    margin-bottom: 12px;
+}
+
+.carta {
+    background: linear-gradient(#0b0d1b, #171027);
+}
+
+.futuro {
+    background:
+        radial-gradient(circle at 20% 20%, #35315e, transparent 25%),
+        radial-gradient(circle at 80% 70%, #402040, transparent 25%),
+        #080912;
+}
+
+.final {
+    background: linear-gradient(#100913, #05050a);
+}
+
+.corazon {
+    font-size: 70px;
+    animation: latido 1.5s infinite;
+}
+
+@keyframes latido {
+    0%,100% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+}
+
+.estrella {
+    position: fixed;
+    width: 3px;
+    height: 3px;
+    background: white;
+    border-radius: 50%;
+    animation: aparecer 3s infinite alternate;
+}
+
+@keyframes aparecer {
+    from { opacity: .2; }
+    to { opacity: 1; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- PORTADA -->
+<section class="portada">
+    <div class="corazon">❤️</div>
+
+    <h1>Para ti, mi niña</h1>
+
+    <p>
+        Preparé algo pequeño para ti...
+        aunque lo que siento por ti no tiene nada de pequeño.
+    </p>
+
+    <button onclick="ir('inicio')">✨ COMENZAR</button>
+</section>
+
+
+<!-- INTRODUCCIÓN -->
+<section id="inicio">
+    <h2>Antes de seguir...</h2>
+
+    <p>
+        Quiero que sepas que no hice esto porque fuera una fecha especial.
+        Lo hice simplemente porque un día me dieron ganas de recordarte
+        lo importante que eres para mí.
+        <br><br>
+        Así que disfruta cada parte, porque hice cada una pensando en ti. ❤️
+    </p>
+
+    <button onclick="ir('razones')">CONTINUAR →</button>
+</section>
+
+
+<!-- 10 COSAS -->
+<section id="razones">
+    <h2>10 cosas que amo de ti ❤️</h2>
+
+    <div class="tarjetas">
+
+        <div class="tarjeta">
+            <h3>01 — Tu forma de ser</h3>
+            <p>Porque eres tú. Y eso ya es suficiente para hacerte especial.</p>
+        </div>
+
+        <div class="tarjeta">
+            <h3>02 — Tu sonrisa</h3>
+            <p>Tiene una manera muy injusta de alegrarme el día.</p>
+        </div>
+
+        <div class="tarjeta">
+            <h3>03 — Cómo me haces sentir</h3>
+            <p>Contigo puedo ser yo sin tener que fingir.</p>
+        </div>
+
+        <div class="tarjeta">
+            <h3>04 — Tus pequeños detalles</h3>
+            <p>Esas cosas que quizá tú ni notas, pero yo sí.</p>
+        </div>
+
+        <div class="tarjeta">
+            <h3>05 — Tu manera de hablar conmigo</h3>
+            <p>Hay conversaciones contigo que podría repetir mil veces.</p>
+        </div>
+
+        <div class="tarjeta">
+            <h3>06 — Tu sentido del humor</h3>
+            <p>Incluso cuando haces que me ría de las cosas más tontas.</p>
+        </div>
+
+        <div class="tarjeta">
+            <h3>07 — Tu cariño</h3>
+            <p>Es de esas cosas que uno aprende a valorar cada día más.</p>
+        </div>
+
+        <div class="tarjeta">
+            <h3>08 — Tu forma de ver la vida</h3>
+            <p>Me encanta descubrir cómo ves el mundo.</p>
+        </div>
+
+        <div class="tarjeta">
+            <h3>09 — Nuestros recuerdos</h3>
+            <p>Desde los más importantes hasta las pequeñas tonterías.</p>
+        </div>
+
+        <div class="tarjeta">
+            <h3>10 — Simplemente tú</h3>
+            <p>Podría hacer una lista interminable y todavía me faltarían razones.</p>
+        </div>
+
+    </div>
+
+    <button onclick="ir('cancion')">SIGUIENTE ❤️</button>
+</section>
+
+
+<!-- CANCIÓN -->
+<section id="cancion">
+    <h2>Una canción para ti 🎵</h2>
+
+    <p>
+        Hay canciones que simplemente escuchamos...
+        y hay canciones que, después de conocer a alguien,
+        empiezan a tener nombre y apellido.
+        <br><br>
+        Esta me hace pensar en ti. ❤️
+    </p>
+
+    <button onclick="abrirCancion()">🎵 ESCUCHAR</button>
+
+    <button onclick="ir('carta')">CONTINUAR →</button>
+</section>
+
+
+<!-- CARTA -->
+<section id="carta" class="carta">
+    <h2>Si pudiera explicarte...</h2>
+
+    <p>
+        A veces siento que decirte “te quiero” se queda corto.
+        <br><br>
+        Porque no se trata solamente de cuánto te quiero,
+        sino de todos esos pequeños momentos en los que me doy cuenta
+        de lo importante que eres para mí.
+        <br><br>
+        Me gusta tener recuerdos contigo.
+        Me gusta hablar contigo.
+        Me gusta reír contigo.
+        Me gusta saber que, entre tantas personas en este mundo,
+        nuestras historias terminaron encontrándose.
+        <br><br>
+        Y si pudiera volver al momento en que te conocí,
+        sabiendo todo lo que sé ahora,
+        volvería a elegir conocerte.
+    </p>
+
+    <button onclick="ir('futuro')">CONTINUAR 🌙</button>
+</section>
+
+
+<!-- FUTURO -->
+<section id="futuro" class="futuro">
+    <h2>Esto todavía no termina... 🌌</h2>
+
+    <p>
+        Esta página tiene recuerdos del pasado,
+        pero hay una sección que todavía no puedo llenar.
+        <br><br>
+
+        <strong>Los recuerdos que todavía nos faltan.</strong>
+        <br><br>
+
+        Porque todavía tenemos lugares por conocer,
+        fotografías por tomar, conversaciones que tener,
+        momentos por vivir y muchísimas historias
+        que todavía no existen.
+        <br><br>
+
+        Y sinceramente...
+        <br><br>
+
+        <strong>Tengo ganas de descubrirlas contigo. ❤️</strong>
+    </p>
+
+    <button onclick="ir('final')">ÚLTIMA SORPRESA 🎁</button>
+</section>
+
+
+<!-- FINAL -->
+<section id="final" class="final">
+
+    <div class="corazon">🎁</div>
+
+    <h2>Hay una última cosa...</h2>
+
+    <button onclick="mostrarRegalo()">ABRIR ❤️</button>
+
+    <div id="regalo" style="display:none; margin-top:35px;">
+
+        <p>
+            Mi niña,
+            <br><br>
+
+            No sé si una página puede explicar todo lo que alguien
+            significa para ti.
+            <br><br>
+
+            Pero hice esta porque quería regalarte algo que pudieras
+            guardar y volver a visitar cuando quisieras.
+            <br><br>
+
+            Gracias por cada momento, cada conversación,
+            cada risa y cada recuerdo.
+            <br><br>
+
+            Espero que cuando volvamos a mirar todo esto dentro de mucho
+            tiempo podamos decir:
+            <br><br>
+
+            <strong>“Mira todo lo que hemos vivido.”</strong>
+            <br><br>
+
+            Te quiero muchísimo. ❤️
+            <br><br>
+
+            <strong>— De mí para ti.</strong>
+            <br><br>
+
+            <em>Fin de la página... pero no de nuestra historia. ❤️</em>
+        </p>
+
+    </div>
+
+</section>
+
+
+<script>
+
+function ir(id) {
+    document.getElementById(id).scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+function mostrarRegalo() {
+    document.getElementById("regalo").style.display = "block";
+}
+
+function abrirCancion() {
+    // AQUÍ PON EL ENLACE DE TU CANCIÓN
+    window.open("https://open.spotify.com/track/7h3mCPlHYCPuSG93s7M3Xt?si=_l7t_OKtSk62zpWb_n5Grg&utm_source=copy-link&sci=spotify%3Acard-config%3A1LIjhMMyy63pxP888mABPT", "_blank");
+}
+
+
+/* ESTRELLAS */
+
+for (let i = 0; i < 80; i++) {
+
+    let estrella = document.createElement("div");
+
+    estrella.className = "estrella";
+
+    estrella.style.left = Math.random() * 100 + "vw";
+    estrella.style.top = Math.random() * 100 + "vh";
+
+    estrella.style.animationDelay =
+        Math.random() * 3 + "s";
+
+    document.body.appendChild(estrella);
+}
+
+</script>
+
+</body>
+              </html>
